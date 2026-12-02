@@ -35,6 +35,12 @@ software into Portuguese.
 | [PicBinderAuto](https://github.com/alexandreafz/PicBinderAuto) | Hands-free multi-page document scanning |
 | [Filosofos-em-Jogo](https://github.com/alexandreafz/Filosofos-em-Jogo) | Cooperative philosophy quiz for the classroom |
 
+### 🔌 ESP32 / Arduino
+
+| Project | What it does |
+|---|---|
+| [Esp-32-S3-Teclado-Mouse](https://github.com/alexandreafz/Esp-32-S3-Teclado-Mouse) | An ESP32-S3 becomes a USB keyboard and mouse controlled over Bluetooth, from your phone (the phone's own keyboard, touchpad, paste) or from a Linux PC (mouse and keyboard locked into the window). PIN + button pairing (Arduino + Android + C++/Qt6) |
+
 ### 🌐 Contributions and translations
 
 | Project | What it does |
@@ -76,6 +82,12 @@ de computação retrô e de traduzir programas para o português.
 | [PicBinder](https://github.com/alexandreafz/picbinder) | Câmera que salva cada foto direto na pasta certa: um botão por pasta, scanner de documentos que salva em PDF pesquisável, texto na foto, anotações, localização, OCR, busca, galeria e backup no Google Drive |
 | [PicBinderAuto](https://github.com/alexandreafz/PicBinderAuto) | Digitaliza várias páginas seguidas sem tocar na tela |
 | [Filosofos-em-Jogo](https://github.com/alexandreafz/Filosofos-em-Jogo) | Quiz cooperativo de filosofia para a sala de aula |
+
+### 🔌 ESP32 / Arduino
+
+| Projeto | O que faz |
+|---|---|
+| [Esp-32-S3-Teclado-Mouse](https://github.com/alexandreafz/Esp-32-S3-Teclado-Mouse) | Um ESP32-S3 vira teclado e mouse USB controlados pelo Bluetooth, do celular (o próprio teclado do Android, touchpad, colagem) ou de um PC com Linux (mouse e teclado presos na janela). Pareamento com PIN + botão (Arduino + Android + C++/Qt6) |
 
 ### 🌐 Contribuições e traduções
 
