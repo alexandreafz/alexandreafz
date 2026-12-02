@@ -40,6 +40,7 @@ software into Portuguese.
 | Project | What it does |
 |---|---|
 | [Esp-32-S3-Teclado-Mouse](https://github.com/alexandreafz/Esp-32-S3-Teclado-Mouse) | An ESP32-S3 becomes a USB keyboard and mouse controlled over Bluetooth, from your phone (the phone's own keyboard, touchpad, paste) or from a Linux PC (mouse and keyboard locked into the window). PIN + button pairing (Arduino + Android + C++/Qt6) |
+| [Esp-32-S3-Teclado](https://github.com/alexandreafz/Esp-32-S3-Teclado) | An ESP32-S3 becomes a USB keyboard you type on from Telegram, from anywhere: text (with Portuguese accents), Enter, Ctrl+Alt+F1…F7 and Ctrl+Alt+Del. Useful for computers with no network or remote access yet. Only your chat controls it; English and Portuguese versions (Arduino) |
 
 ### 🌐 Contributions and translations
 
@@ -88,6 +89,7 @@ de computação retrô e de traduzir programas para o português.
 | Projeto | O que faz |
 |---|---|
 | [Esp-32-S3-Teclado-Mouse](https://github.com/alexandreafz/Esp-32-S3-Teclado-Mouse) | Um ESP32-S3 vira teclado e mouse USB controlados pelo Bluetooth, do celular (o próprio teclado do Android, touchpad, colagem) ou de um PC com Linux (mouse e teclado presos na janela). Pareamento com PIN + botão (Arduino + Android + C++/Qt6) |
+| [Esp-32-S3-Teclado](https://github.com/alexandreafz/Esp-32-S3-Teclado) | Um ESP32-S3 vira um teclado USB que você usa pelo Telegram, de qualquer lugar: texto (com acentos), Enter, Ctrl+Alt+F1…F7 e Ctrl+Alt+Del. Útil para computadores ainda sem rede ou sem acesso remoto. Só o seu chat controla; versões em português e inglês (Arduino) |
 
 ### 🌐 Contribuições e traduções
 
