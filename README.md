@@ -11,7 +11,7 @@
 
 ## English
 
-I'm a teacher and I use Linux (Debian + KDE Plasma) every day. I write software to solve my
+I'm a high school teacher and I use Linux (Debian + KDE Plasma) every day. I write software to solve my
 own problems and those of the people I work with: **C++/Qt6** desktop apps, **Android** apps,
 classroom tools and **ESP8266/ESP32/Arduino** projects. I also enjoy retro computing and translating
 software into Portuguese.
@@ -60,7 +60,7 @@ If any of these projects helped you, consider buying me a coffee:
 
 ## Português
 
-Sou professor e uso Linux (Debian + KDE Plasma) no dia a dia. Faço programas para resolver
+Sou professor no ensino médio e uso Linux (Debian + KDE Plasma) no dia a dia. Faço programas para resolver
 problemas meus e de quem trabalha comigo: aplicativos de desktop em **C++/Qt6**, apps
 **Android**, ferramentas para sala de aula e projetos com **ESP8266/ESP32/Arduino**. Também gosto
 de computação retrô e de traduzir programas para o português.
