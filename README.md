@@ -26,6 +26,7 @@ software into Portuguese.
 | [MicCast](https://github.com/alexandreafz/MicCast) | Stream your PC microphone to your phone, adjust gain and record (Qt6 + Android) |
 | [ToDo.v](https://github.com/alexandreafz/ToDo.v) | todo.txt task manager with calendar and timeline, made to live in an Obsidian vault: desktop app, terminal app and Android app sharing the same file (Python/Qt + Go + Android) |
 | [Rclone Drive](https://github.com/alexandreafz/rclone-drive) | Google Drive backup in the system tray, Insync-style: automatic backups that upload as soon as files change, one-off uploads, a Drive file browser and versioned backups of system folders like /etc. Built on a trimmed-down rclone (Google Drive only) with much faster uploads (Go + C++/Qt6) |
+| [PDFtk GUI](https://github.com/alexandreafz/pdftk-gui) | PDF page editor on top of pdftk: page thumbnails, rotate, remove, reorder by dragging, merge, extract and split; OCR to make scanned pages searchable, password removal and giant posters split into sheets to print and glue, with cut marks and an assembly guide (Python/Qt6) |
 
 ### 📱 Android
 
@@ -75,6 +76,7 @@ de computação retrô e de traduzir programas para o português.
 | [MicCast](https://github.com/alexandreafz/MicCast) | Microfone do PC no celular: ouvir, ajustar e gravar (Qt6 + Android) |
 | [ToDo.v](https://github.com/alexandreafz/ToDo.v) | Gerenciador de tarefas todo.txt com calendário e timeline, feito para morar no cofre do Obsidian: app gráfico, app de terminal e app Android usando o mesmo arquivo (Python/Qt + Go + Android) |
 | [Rclone Drive](https://github.com/alexandreafz/rclone-drive) | Backup no Google Drive pela bandeja do sistema, no estilo Insync: backups automáticos que enviam assim que os arquivos mudam, envios avulsos, navegador de arquivos do Drive e backup com versões de pastas do sistema como o /etc. Usa um rclone enxuto (só Google Drive) com envio bem mais rápido (Go + C++/Qt6) |
+| [PDFtk GUI](https://github.com/alexandreafz/pdftk-gui) | Editor de páginas de PDF com o pdftk: miniaturas, girar, remover, reordenar arrastando, mesclar, extrair e dividir; OCR para tornar pesquisáveis páginas digitalizadas, remoção de senha e cartazes gigantes divididos em folhas para imprimir e colar, com marcas de corte e guia de montagem (Python/Qt6) |
 
 ### 📱 Android
 
