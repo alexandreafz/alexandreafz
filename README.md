@@ -35,6 +35,7 @@ software into Portuguese.
 | [PicBinder](https://github.com/alexandreafz/picbinder) | Camera that saves each photo straight into the right folder: one button per folder, document scanner that saves searchable PDFs, text on photo, notes, location, OCR, search, gallery and Google Drive backup |
 | [PicBinderAuto](https://github.com/alexandreafz/PicBinderAuto) | Hands-free multi-page document scanning |
 | [Filosofos-em-Jogo](https://github.com/alexandreafz/Filosofos-em-Jogo) | Cooperative philosophy quiz for the classroom |
+| [Hourly Beep](https://github.com/alexandreafz/HourlyBeep) | The "beep-beep" on the hour of 80s and 90s digital watches: two short beeps every hour (with quiet hours) or only at the times you choose |
 
 ### 🔌 ESP32 / Arduino
 
@@ -85,6 +86,7 @@ de computação retrô e de traduzir programas para o português.
 | [PicBinder](https://github.com/alexandreafz/picbinder) | Câmera que salva cada foto direto na pasta certa: um botão por pasta, scanner de documentos que salva em PDF pesquisável, texto na foto, anotações, localização, OCR, busca, galeria e backup no Google Drive |
 | [PicBinderAuto](https://github.com/alexandreafz/PicBinderAuto) | Digitaliza várias páginas seguidas sem tocar na tela |
 | [Filosofos-em-Jogo](https://github.com/alexandreafz/Filosofos-em-Jogo) | Quiz cooperativo de filosofia para a sala de aula |
+| [Bipe de Hora](https://github.com/alexandreafz/HourlyBeep) | O "pi-pi" de hora em hora dos relógios digitais dos anos 80 e 90: dois bipes curtos a cada hora (com horário silencioso) ou só nos horários que você escolher |
 
 ### 🔌 ESP32 / Arduino
 
